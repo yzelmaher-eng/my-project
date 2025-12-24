@@ -1,0 +1,146 @@
+/* ============================================
+   🆕 REASONING SECTION STYLES
+   Add this to: frontend/src/styles/App.css
+   ============================================ */
+
+/* Reasoning Container */
+.reasoning-section {
+  margin: 10px 0;
+  border: 1px solid #333;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #0a0a0a 0%, #1a0a1a 100%);
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(255, 0, 255, 0.1);
+}
+
+/* Reasoning Toggle Button */
+.reasoning-toggle {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 15px;
+  cursor: pointer;
+  user-select: none;
+  transition: all 0.2s;
+  border-bottom: 1px solid transparent;
+}
+
+.reasoning-toggle:hover {
+  background: rgba(255, 0, 255, 0.05);
+  border-bottom-color: #ff00ff;
+}
+
+/* Reasoning Icon (Arrow) */
+.reasoning-icon {
+  color: #ff00ff;
+  font-size: 0.8em;
+  transition: transform 0.2s;
+  min-width: 12px;
+}
+
+/* Reasoning Label */
+.reasoning-label {
+  color: #ff00ff;
+  font-weight: 600;
+  font-size: 0.9em;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+/* Reasoning Hint */
+.reasoning-hint {
+  margin-left: auto;
+  color: #666;
+  font-size: 0.8em;
+  font-style: italic;
+  opacity: 0.6;
+  transition: opacity 0.2s;
+}
+
+.reasoning-toggle:hover .reasoning-hint {
+  opacity: 1;
+  color: #ff00ff;
+}
+
+/* Reasoning Content (Expanded) */
+.reasoning-content {
+  padding: 15px;
+  background: rgba(255, 0, 255, 0.02);
+  border-top: 1px solid rgba(255, 0, 255, 0.2);
+  color: #00ff00;
+  font-family: 'Courier New', 'Monaco', 'Consolas', monospace;
+  font-size: 0.85em;
+  line-height: 1.6;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+  animation: slideDown 0.3s ease-out;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    max-height: 0;
+    padding-top: 0;
+    padding-bottom: 0;
+  }
+  to {
+    opacity: 1;
+    max-height: 1000px;
+    padding-top: 15px;
+    padding-bottom: 15px;
+  }
+}
+
+/* Reasoning Content Styling */
+.reasoning-content p {
+  margin: 8px 0;
+}
+
+.reasoning-content ul,
+.reasoning-content ol {
+  margin: 8px 0;
+  padding-left: 20px;
+}
+
+.reasoning-content li {
+  margin: 4px 0;
+  color: #00ff00;
+}
+
+/* Make reasoning text slightly different from main content */
+.reasoning-content {
+  opacity: 0.9;
+}
+
+/* Glow effect on hover */
+.reasoning-section:hover {
+  box-shadow: 0 0 15px rgba(255, 0, 255, 0.2);
+  border-color: rgba(255, 0, 255, 0.4);
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+  .reasoning-toggle {
+    padding: 8px 12px;
+  }
+  
+  .reasoning-content {
+    padding: 12px;
+    font-size: 0.8em;
+  }
+  
+  .reasoning-hint {
+    display: none;
+  }
+}
+
+/* Dark theme enhancement */
+.reasoning-section {
+  backdrop-filter: blur(10px);
+}
+
+/* Accessibility: Focus state */
+.reasoning-toggle:focus {
+  outline: 2px solid #ff00ff;
+  outline-offset: 2px;
+}

@@ -1,0 +1,80 @@
+/* Code Block Preview (in chat) */
+.code-block-preview {
+  margin: 12px 0;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #1a1a1a;
+  border: 1px solid #333;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+  transition: all 0.2s;
+}
+
+.code-block-preview:hover {
+  border-color: #00ff00;
+  box-shadow: 0 0 15px rgba(0, 255, 0, 0.2);
+}
+
+.code-preview-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 12px;
+  background: #0d0d0d;
+  border-bottom: 1px solid #333;
+}
+
+.code-language {
+  font-size: 0.85em;
+  color: #00ff00;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* 🆕 New auto-open indicator (replaces button) */
+.auto-open-indicator {
+  font-size: 0.85em;
+  color: #00ff00;
+  opacity: 0.7;
+  font-family: 'Courier New', monospace;
+  animation: fadeIn 0.5s ease-in;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 0.7; }
+}
+
+.code-preview-snippet {
+  padding: 12px;
+  font-family: 'Courier New', 'Monaco', 'Consolas', monospace;
+  font-size: 0.85em;
+  color: #00ff00;
+  opacity: 0.7;
+  white-space: pre;
+  overflow: hidden;
+}
+
+/* Message text styling (for non-code content) */
+.message-text {
+  white-space: pre-wrap;
+  word-wrap: break-word;
+}
+
+/* Inline code (single backticks) */
+.message-content code {
+  background: #1a1a1a;
+  padding: 2px 6px;
+  border-radius: 3px;
+  font-family: 'Courier New', monospace;
+  font-size: 0.9em;
+  color: #00ff00;
+  border: 1px solid #333;
+}
+
+/* Make sure code blocks don't get inline code styling */
+.code-block code {
+  background: transparent !important;
+  padding: 0 !important;
+  border: none !important;
+}
